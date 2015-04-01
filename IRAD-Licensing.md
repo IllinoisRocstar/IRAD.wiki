@@ -1,9 +1,4 @@
-**_IRAD_** Licensing
-------
-
-***
-
-Something here.
+Coming Soon.
 
 ***
 
