@@ -22,3 +22,13 @@ Featuring also:
 + Example/model documentation
 + Built-in support for unit testing
 + No TPL dependencies
+
+***
+
+Navigation links
+---
+
+[Licensing](Licensing)
+[Members](Members)
+[Related](Related Work)
+[Funding](Funding)
