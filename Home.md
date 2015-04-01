@@ -30,5 +30,5 @@ Navigation links
 
 [Licensing](Licensing)
 [Members](Members)
-[Related](Related Work)
+[Related](https://sourceforge.net/p/openmultiphys/wiki/Consortium%20for%20Open%20Multiphysics/)
 [Funding](Funding)
