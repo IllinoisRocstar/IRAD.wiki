@@ -1,4 +1,4 @@
-IRAD is brought to you by the [Illinois Rocstar](http://www.illinoisrocstar.com/) development team:
+_IRAD_ is brought to you by the [Illinois Rocstar](http://www.illinoisrocstar.com/) development team:
 
 * [Michael Anderson](https://github.com/users/mjandersonir) 
 * [Michael Campbell](https://github.com/users/soillgringo)
